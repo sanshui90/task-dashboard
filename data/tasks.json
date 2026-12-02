@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-02 11:33:24",
+  "update_time": "2026-12-02 19:40:37",
   "date_range": {
     "start": "2026-11-23",
     "end": "2027-01-03",
@@ -2299,18 +2299,6 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001242588",
-          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 功能开发",
-          "status": "overdue",
-          "begin": "2026-11-30",
-          "due": "2026-11-30",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238794",
-          "workspace_id": "65152329",
-          "owner": "云燕;"
-        },
-        {
           "id": "1165152329001245742",
           "name": "【中航证券四期】企微管家测试环境部署 定制需求联调",
           "status": "done",
@@ -2349,11 +2337,11 @@
         {
           "id": "1165152329001242596",
           "name": "【中航证券四期】企微管家测试环境部署 定制适配联调",
-          "status": "overdue",
-          "begin": "2026-12-01",
-          "due": "2026-12-01",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "status": "done",
+          "begin": "2026-12-02",
+          "due": "2026-12-02",
+          "effort": 3.0,
+          "effort_completed": 3.0,
           "story_id": "1165152329001240207",
           "workspace_id": "65152329",
           "owner": "云燕;"
@@ -2367,6 +2355,18 @@
           "effort": 8.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001238762",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001242588",
+          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 功能开发",
+          "status": "done",
+          "begin": "2026-12-02",
+          "due": "2026-12-02",
+          "effort": 6.0,
+          "effort_completed": 6.0,
+          "story_id": "1165152329001238794",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
@@ -2481,14 +2481,14 @@
       ],
       "daily_data": {
         "2026-12-01": {
-          "hours": 18,
-          "task_count": 4,
-          "saturation": "overload"
+          "hours": 10,
+          "task_count": 3,
+          "saturation": "busy"
         },
         "2026-11-30": {
-          "hours": 18,
-          "task_count": 3,
-          "saturation": "overload"
+          "hours": 10,
+          "task_count": 2,
+          "saturation": "busy"
         },
         "2026-11-28": {
           "hours": 7,
@@ -2510,6 +2510,11 @@
           "task_count": 4,
           "saturation": "busy"
         },
+        "2026-12-02": {
+          "hours": 17,
+          "task_count": 3,
+          "saturation": "overload"
+        },
         "2026-12-09": {
           "hours": 16,
           "task_count": 2,
@@ -2521,11 +2526,6 @@
           "saturation": "normal"
         },
         "2026-12-07": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-02": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -4642,9 +4642,9 @@
   "summary": {
     "total_tasks": 308,
     "by_status": {
-      "done": 210,
+      "done": 212,
       "pending": 74,
-      "overdue": 24
+      "overdue": 22
     },
     "by_week": {
       "2026-11-30": 105,
