@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-03 12:08:53",
+  "update_time": "2026-12-03 15:35:00",
   "date_range": {
     "start": "2026-11-23",
     "end": "2027-01-03",
@@ -9,7 +9,7 @@
     {
       "name": "迷雾;",
       "avatar": "迷",
-      "task_count": 26,
+      "task_count": 34,
       "tasks": [
         {
           "id": "1165152329001242520",
@@ -266,11 +266,11 @@
         {
           "id": "1165152329001244297",
           "name": "【国投证券三期】【零售】客户动态整合定开功能事项跟进协调",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-02",
           "due": "2026-12-02",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238763",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -278,11 +278,11 @@
         {
           "id": "1165152329001244296",
           "name": "【日照银行一期】二阶段和二期需求范围沟通",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-02",
           "due": "2026-12-02",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001237283",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -290,11 +290,11 @@
         {
           "id": "1165152329001244299",
           "name": "【东莞证券信创升级】周例会及企微管家生产环境升级验收事项跟进",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-03",
           "due": "2026-12-03",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001223425",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -302,11 +302,11 @@
         {
           "id": "1165152329001244298",
           "name": "【国投证券三期】【零售】零售需求事项跟进及项目问题处理",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-03",
           "due": "2026-12-03",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238794",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -322,9 +322,130 @@
           "story_id": "1165152329001228502",
           "workspace_id": "65152329",
           "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245942",
+          "name": "【日照银行一期】生产环境上线分支行试点问题处理",
+          "status": "pending",
+          "begin": "2026-12-07",
+          "due": "2026-12-07",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001220052",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245943",
+          "name": "【中邮证券二期】【变更优化】MOT后台统计及MOT转线索增加任务摘要字段显示测试环境调试及对接",
+          "status": "pending",
+          "begin": "2026-12-08",
+          "due": "2026-12-08",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001243903",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245948",
+          "name": "【日照银行一期】一阶段上线事项处理及二阶段事项沟通",
+          "status": "pending",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 2.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001237283",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245947",
+          "name": "【国投证券三期】投顾助手会存对接改造事项跟进",
+          "status": "pending",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 2.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001241907",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245944",
+          "name": "【东莞证券】定制功能实现推进",
+          "status": "pending",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001242951",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245951",
+          "name": "【国投证券三期】【安全】智能名片安全改造技术方案评审及进展推进",
+          "status": "pending",
+          "begin": "2026-12-10",
+          "due": "2026-12-10",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238801",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245950",
+          "name": "【中邮证券二期】企微管家技术咨询支持及其他事项处理",
+          "status": "pending",
+          "begin": "2026-12-10",
+          "due": "2026-12-10",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001201516",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001245953",
+          "name": "【日照银行一期】项目事项处理及出差路上",
+          "status": "pending",
+          "begin": "2026-12-11",
+          "due": "2026-12-11",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001237283",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
         }
       ],
       "daily_data": {
+        "2026-12-11": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-10": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
+        "2026-12-09": {
+          "hours": 8,
+          "task_count": 3,
+          "saturation": "normal"
+        },
+        "2026-12-08": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-07": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
         "2026-11-28": {
           "hours": 8,
           "task_count": 2,
@@ -2164,7 +2285,7 @@
     {
       "name": "云燕;",
       "avatar": "云",
-      "task_count": 28,
+      "task_count": 33,
       "tasks": [
         {
           "id": "1165152329001243262",
@@ -2371,18 +2492,6 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001242591",
-          "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能开发",
-          "status": "overdue",
-          "begin": "2026-12-02",
-          "due": "2026-12-02",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238762",
-          "workspace_id": "65152329",
-          "owner": "云燕;"
-        },
-        {
           "id": "1165152329001242588",
           "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 功能开发",
           "status": "done",
@@ -2395,38 +2504,50 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001242589",
-          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 功能联调",
-          "status": "pending",
+          "id": "1165152329001245965",
+          "name": "【香港AIA一期】公告功能 走查问题处理",
+          "status": "done",
           "begin": "2026-12-03",
           "due": "2026-12-03",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238794",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001234865",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001245964",
+          "name": "【南宁市区联社一期】企微管家生产环境部署pm：运营事项沟通及周会跟进",
+          "status": "done",
+          "begin": "2026-12-03",
+          "due": "2026-12-03",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001235861",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001245963",
+          "name": "【中航证券四期】企微管家测试环境部署 定制适配联调及pm工作推进周会",
+          "status": "done",
+          "begin": "2026-12-03",
+          "due": "2026-12-03",
+          "effort": 3.0,
+          "effort_completed": 3.0,
+          "story_id": "1165152329001240207",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
         {
           "id": "1165152329001241478",
-          "name": "【国投证券三期】【零售】完善国投客户画像（10人天） 功能开发",
-          "status": "pending",
+          "name": "【国投证券三期】【零售】完善国投客户画像（10人天） 客户侧对接",
+          "status": "done",
           "begin": "2026-12-03",
           "due": "2026-12-03",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 4.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238798",
-          "workspace_id": "65152329",
-          "owner": "云燕;"
-        },
-        {
-          "id": "1165152329001242590",
-          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天）功能联调",
-          "status": "pending",
-          "begin": "2026-12-04",
-          "due": "2026-12-04",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238794",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
@@ -2467,14 +2588,14 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001242594",
-          "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能联调",
+          "id": "1165152329001245958",
+          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报） 功能开发",
           "status": "pending",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 8.0,
           "effort_completed": 0.0,
-          "story_id": "1165152329001238762",
+          "story_id": "1165152329001241712",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
@@ -2491,6 +2612,30 @@
           "owner": "云燕;"
         },
         {
+          "id": "1165152329001245959",
+          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报） 功能开发",
+          "status": "pending",
+          "begin": "2026-12-10",
+          "due": "2026-12-10",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001241712",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001242589",
+          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 功能联调",
+          "status": "pending",
+          "begin": "2026-12-10",
+          "due": "2026-12-10",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238794",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
           "id": "1165152329001237858",
           "name": "【香港AIA一期】通讯录导入与企微同步 功能联调",
           "status": "pending",
@@ -2501,9 +2646,60 @@
           "story_id": "1165152329001234863",
           "workspace_id": "65152329",
           "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001242594",
+          "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能联调",
+          "status": "pending",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238762",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001242591",
+          "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能联调",
+          "status": "pending",
+          "begin": "2026-12-15",
+          "due": "2026-12-15",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238762",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001242590",
+          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天）功能联调",
+          "status": "pending",
+          "begin": "2026-12-16",
+          "due": "2026-12-16",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238794",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
         }
       ],
       "daily_data": {
+        "2026-12-03": {
+          "hours": 10,
+          "task_count": 4,
+          "saturation": "busy"
+        },
+        "2026-12-10": {
+          "hours": 24,
+          "task_count": 3,
+          "saturation": "overload"
+        },
+        "2026-12-09": {
+          "hours": 16,
+          "task_count": 2,
+          "saturation": "overload"
+        },
         "2026-12-01": {
           "hours": 10,
           "task_count": 3,
@@ -2535,14 +2731,14 @@
           "saturation": "busy"
         },
         "2026-12-02": {
-          "hours": 17,
-          "task_count": 3,
-          "saturation": "overload"
-        },
-        "2026-12-09": {
-          "hours": 16,
+          "hours": 9,
           "task_count": 2,
-          "saturation": "overload"
+          "saturation": "busy"
+        },
+        "2026-12-14": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
         },
         "2026-12-08": {
           "hours": 8,
@@ -2554,17 +2750,17 @@
           "task_count": 1,
           "saturation": "normal"
         },
+        "2026-12-15": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-16": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
         "2026-12-04": {
-          "hours": 16,
-          "task_count": 2,
-          "saturation": "overload"
-        },
-        "2026-12-03": {
-          "hours": 16,
-          "task_count": 2,
-          "saturation": "overload"
-        },
-        "2026-12-10": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -4664,17 +4860,17 @@
     }
   ],
   "summary": {
-    "total_tasks": 310,
+    "total_tasks": 323,
     "by_status": {
-      "pending": 58,
-      "done": 217,
-      "overdue": 35
+      "done": 225,
+      "pending": 66,
+      "overdue": 32
     },
     "by_week": {
       "2026-11-30": 107,
+      "2026-12-07": 37,
       "2026-11-23": 175,
-      "2026-12-07": 27,
-      "2026-12-14": 1
+      "2026-12-14": 4
     }
   }
 }
