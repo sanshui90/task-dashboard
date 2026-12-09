@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-08 23:53:58",
+  "update_time": "2026-12-09 09:01:45",
   "date_range": {
     "start": "2026-11-30",
     "end": "2027-01-10",
@@ -134,7 +134,7 @@
         {
           "id": "1165152329001245943",
           "name": "【中邮证券二期】【变更优化】MOT后台统计及MOT转线索增加任务摘要字段显示测试环境调试及对接",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -903,7 +903,7 @@
         {
           "id": "1165152329001246461",
           "name": "【深农商行二期】【P2】【标品】审批管理-审批人设置通过API对接拓展点新增申请人入参开发",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -1322,7 +1322,7 @@
         {
           "id": "1165152329001246443",
           "name": "【重庆三峡银行一期】内网密码登录对接",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -1590,7 +1590,7 @@
         {
           "id": "1165152329001244240",
           "name": "【香港AIA一期】通讯录导入与企微同步（25人天）-前后端联调",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -1824,7 +1824,7 @@
         {
           "id": "1165152329001246297",
           "name": "【北京农商行】私有化定制-生产环境部署-准备发版sop",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -2111,7 +2111,7 @@
         {
           "id": "1165152329001239219",
           "name": "【深农商行二期】【P3】客户跟进对接（变更）- 前后端联调",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -3071,7 +3071,7 @@
         {
           "id": "1165152329001244457",
           "name": "【财信吉祥人寿一期】【P1】SCRM认领标签，测试用例输出",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 4.0,
@@ -3392,7 +3392,7 @@
         {
           "id": "1165152329001223186",
           "name": "【长江证券四期】企微管家私有化+定制-生产环境升级",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -3506,7 +3506,7 @@
     {
       "name": "阿政;",
       "avatar": "阿",
-      "task_count": 28,
+      "task_count": 35,
       "tasks": [
         {
           "id": "1165152329001246036",
@@ -3701,127 +3701,151 @@
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001243937",
-          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）",
-          "status": "overdue",
+          "id": "1165152329001246728",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）-银河证券生产升级",
+          "status": "done",
           "begin": "2026-12-05",
           "due": "2026-12-05",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001216732",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001243938",
-          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）",
-          "status": "overdue",
+          "id": "1165152329001246729",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）-银河证券生产升级",
+          "status": "done",
           "begin": "2026-12-06",
           "due": "2026-12-06",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001216732",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001246005",
-          "name": "【财信吉祥人寿一期】企微管家开发/测试环境部署-部署合并库版本",
-          "status": "overdue",
+          "id": "1165152329001246736",
+          "name": "【中国人寿养老一期】维护-中国人寿养老新服务器网络申请",
+          "status": "done",
           "begin": "2026-12-07",
           "due": "2026-12-07",
-          "effort": 4.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001213562",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001225021",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001246000",
-          "name": "【重庆三峡银行】企微管家SIT环境部署",
-          "status": "overdue",
+          "id": "1165152329001246735",
+          "name": "【北京农商行】私有化定制-维保工作-北京农商行准备发版材料",
+          "status": "done",
           "begin": "2026-12-07",
           "due": "2026-12-07",
-          "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001196310",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246734",
+          "name": "【东莞证券】【合入 26.5 基线】一客一码相关需求-东莞证券新需求发版",
+          "status": "done",
+          "begin": "2026-12-07",
+          "due": "2026-12-07",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001243902",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246732",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）-银河证券生产升级，排查升级问题",
+          "status": "done",
+          "begin": "2026-12-07",
+          "due": "2026-12-07",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001216732",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246730",
+          "name": "【重庆三峡银行】企微管家SIT环境部署-三峡银行sit部署，排查superset适配问题，部署大数据，测试tongweb",
+          "status": "done",
+          "begin": "2026-12-07",
+          "due": "2026-12-07",
+          "effort": 3.0,
+          "effort_completed": 3.0,
           "story_id": "1165152329001238080",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001246006",
-          "name": "【财信吉祥人寿一期】企微管家开发/测试环境部署-部署合并库版本",
-          "status": "pending",
+          "id": "1165152329001246738",
+          "name": "【中航证券四期】企微管家生产环境部署-中航证券升级相关文档",
+          "status": "done",
           "begin": "2026-12-08",
           "due": "2026-12-08",
-          "effort": 4.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001213562",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001240208",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001246001",
-          "name": "【重庆三峡银行】企微管家SIT环境部署",
-          "status": "pending",
+          "id": "1165152329001246737",
+          "name": "【北京农商行】私有化定制-维保工作-北京农商行上线文档",
+          "status": "done",
           "begin": "2026-12-08",
           "due": "2026-12-08",
-          "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001196310",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246733",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）-银河证券，排查升级问题，生产发版",
+          "status": "done",
+          "begin": "2026-12-08",
+          "due": "2026-12-08",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001216732",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246731",
+          "name": "【重庆三峡银行】企微管家SIT环境部署-三峡银行sit部署，测试tongweb，整理开网材料",
+          "status": "done",
+          "begin": "2026-12-08",
+          "due": "2026-12-08",
+          "effort": 2.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001238080",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001246007",
-          "name": "【财信吉祥人寿一期】企微管家开发/测试环境部署-部署合并库版本",
-          "status": "pending",
-          "begin": "2026-12-09",
-          "due": "2026-12-09",
-          "effort": 4.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001213562",
-          "workspace_id": "65152329",
-          "owner": "阿政;"
-        },
-        {
-          "id": "1165152329001246002",
-          "name": "【重庆三峡银行】企微管家SIT环境部署",
-          "status": "pending",
-          "begin": "2026-12-09",
-          "due": "2026-12-09",
-          "effort": 4.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238080",
-          "workspace_id": "65152329",
-          "owner": "阿政;"
-        },
-        {
-          "id": "1165152329001246020",
-          "name": "【重庆三峡银行】企微管家SIT环境部署",
-          "status": "pending",
-          "begin": "2026-12-10",
-          "due": "2026-12-10",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238080",
-          "workspace_id": "65152329",
-          "owner": "阿政;"
-        },
-        {
-          "id": "1165152329001245996",
+          "id": "1165152329001246727",
           "name": "【中航证券四期】企微管家生产环境部署",
           "status": "pending",
           "begin": "2026-12-11",
           "due": "2026-12-11",
-          "effort": 8.0,
+          "effort": 4.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001240208",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001245998",
+          "id": "1165152329001246725",
           "name": "【中航证券四期】企微管家生产环境部署",
           "status": "pending",
           "begin": "2026-12-12",
@@ -3833,7 +3857,7 @@
           "owner": "阿政;"
         },
         {
-          "id": "1165152329001246018",
+          "id": "1165152329001246726",
           "name": "【中航证券四期】企微管家生产环境部署",
           "status": "pending",
           "begin": "2026-12-13",
@@ -3843,9 +3867,129 @@
           "story_id": "1165152329001240208",
           "workspace_id": "65152329",
           "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246739",
+          "name": "【财信吉祥人寿一期】企微管家开发/测试环境部署-部署合并库版本",
+          "status": "pending",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001213562",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246741",
+          "name": "【财信吉祥人寿一期】企微管家开发/测试环境部署-部署合并库版本",
+          "status": "pending",
+          "begin": "2026-12-15",
+          "due": "2026-12-15",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001213562",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246742",
+          "name": "【财信吉祥人寿一期】企微管家开发/测试环境部署-部署合并库版本",
+          "status": "pending",
+          "begin": "2026-12-16",
+          "due": "2026-12-16",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001213562",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246743",
+          "name": "【财信吉祥人寿一期】企微管家UAT环境部署-部署合并库版本",
+          "status": "pending",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001222395",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001246744",
+          "name": "【财信吉祥人寿一期】企微管家UAT环境部署-部署合并库版本",
+          "status": "pending",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001222395",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
         }
       ],
       "daily_data": {
+        "2026-12-18": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-17": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-16": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-15": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-14": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-08": {
+          "hours": 8,
+          "task_count": 4,
+          "saturation": "normal"
+        },
+        "2026-12-07": {
+          "hours": 8,
+          "task_count": 5,
+          "saturation": "normal"
+        },
+        "2026-12-06": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-05": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-11": {
+          "hours": 4,
+          "task_count": 1,
+          "saturation": "low"
+        },
+        "2026-12-13": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-12": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
         "2026-12-04": {
           "hours": 8,
           "task_count": 4,
@@ -3867,51 +4011,6 @@
           "saturation": "normal"
         },
         "2026-11-30": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-10": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-13": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-09": {
-          "hours": 8,
-          "task_count": 2,
-          "saturation": "normal"
-        },
-        "2026-12-08": {
-          "hours": 8,
-          "task_count": 2,
-          "saturation": "normal"
-        },
-        "2026-12-07": {
-          "hours": 8,
-          "task_count": 2,
-          "saturation": "normal"
-        },
-        "2026-12-12": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-11": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-06": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-05": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -3998,7 +4097,7 @@
         {
           "id": "1165152329001246250",
           "name": "注册码需求-列表编写",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -4155,7 +4254,7 @@
         {
           "id": "1165152329001233148",
           "name": "【内部标签】-开发同步增量打标数据功能代码",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
@@ -4401,17 +4500,17 @@
     }
   ],
   "summary": {
-    "total_tasks": 286,
+    "total_tasks": 293,
     "by_status": {
-      "done": 176,
-      "pending": 82,
-      "overdue": 28
+      "pending": 72,
+      "done": 187,
+      "overdue": 34
     },
     "by_week": {
-      "2026-12-07": 95,
+      "2026-12-14": 21,
+      "2026-12-07": 97,
       "2026-11-30": 170,
-      "2026-12-21": 5,
-      "2026-12-14": 16
+      "2026-12-21": 5
     }
   }
 }
