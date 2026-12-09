@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-09 09:01:45",
+  "update_time": "2026-12-09 17:41:33",
   "date_range": {
     "start": "2026-11-30",
     "end": "2027-01-10",
@@ -272,7 +272,7 @@
     {
       "name": "翔宇;",
       "avatar": "翔",
-      "task_count": 25,
+      "task_count": 27,
       "tasks": [
         {
           "id": "1165152329001245590",
@@ -491,6 +491,18 @@
           "owner": "翔宇;"
         },
         {
+          "id": "1165152329001246794",
+          "name": "【财信吉祥人寿一期】【P1】人群包按渠道创建-sftp对接开发",
+          "status": "done",
+          "begin": "2026-12-08",
+          "due": "2026-12-08",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001246756",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
           "id": "1165152329001244344",
           "name": "【财信吉祥人寿一期】【P1】SCRM认领标签-接口开发",
           "status": "done",
@@ -503,13 +515,25 @@
           "owner": "翔宇;"
         },
         {
+          "id": "1165152329001246795",
+          "name": "【财信吉祥人寿一期】【P1】人群包按渠道创建-联调",
+          "status": "done",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001246756",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
           "id": "1165152329001244343",
           "name": "【财信吉祥人寿一期】【P1】SCRM认领标签-接口开发",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001243845",
           "workspace_id": "65152329",
           "owner": "翔宇;"
@@ -576,6 +600,16 @@
         }
       ],
       "daily_data": {
+        "2026-12-09": {
+          "hours": 10,
+          "task_count": 2,
+          "saturation": "busy"
+        },
+        "2026-12-08": {
+          "hours": 10,
+          "task_count": 2,
+          "saturation": "busy"
+        },
         "2026-12-07": {
           "hours": 10,
           "task_count": 4,
@@ -630,16 +664,6 @@
           "hours": 9,
           "task_count": 3,
           "saturation": "busy"
-        },
-        "2026-12-08": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-09": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
         }
       }
     },
@@ -2315,7 +2339,7 @@
     {
       "name": "云燕;",
       "avatar": "云",
-      "task_count": 29,
+      "task_count": 30,
       "tasks": [
         {
           "id": "1165152329001245632",
@@ -2558,13 +2582,25 @@
           "owner": "云燕;"
         },
         {
+          "id": "1165152329001246820",
+          "name": "【中航证券四期】企微管家测试环境部署 提测问跟进",
+          "status": "done",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001240207",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
           "id": "1165152329001245958",
-          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报） 功能开发",
-          "status": "pending",
+          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报） 联调",
+          "status": "done",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001241712",
           "workspace_id": "65152329",
           "owner": "云燕;"
@@ -2667,6 +2703,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-09": {
+          "hours": 18,
+          "task_count": 3,
+          "saturation": "overload"
+        },
         "2026-12-08": {
           "hours": 10,
           "task_count": 3,
@@ -2690,11 +2731,6 @@
         "2026-12-10": {
           "hours": 24,
           "task_count": 3,
-          "saturation": "overload"
-        },
-        "2026-12-09": {
-          "hours": 16,
-          "task_count": 2,
           "saturation": "overload"
         },
         "2026-12-01": {
@@ -2742,7 +2778,7 @@
     {
       "name": "希希;",
       "avatar": "希",
-      "task_count": 33,
+      "task_count": 36,
       "tasks": [
         {
           "id": "1165152329001245498",
@@ -3069,18 +3105,6 @@
           "owner": "希希;"
         },
         {
-          "id": "1165152329001244457",
-          "name": "【财信吉祥人寿一期】【P1】SCRM认领标签，测试用例输出",
-          "status": "overdue",
-          "begin": "2026-12-08",
-          "due": "2026-12-08",
-          "effort": 4.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001243845",
-          "workspace_id": "65152329",
-          "owner": "希希;"
-        },
-        {
           "id": "1165152329001244455",
           "name": "【财信吉祥人寿一期】【P1】生日同步，测试用例输出",
           "status": "done",
@@ -3105,6 +3129,42 @@
           "owner": "希希;"
         },
         {
+          "id": "1165152329001246798",
+          "name": "【日照银行一期】企微管家私有化生产环境部署，生产环境遗留问题跟进及回归",
+          "status": "done",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001220052",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001246797",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天），生产环境遗留问题跟进及回归",
+          "status": "done",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001216732",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001246796",
+          "name": "【中信信托一期】【P0】【合入26.05基线】组合素材风险等级配置与客户适当性匹配规则优化，测试环境测试",
+          "status": "done",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001240003",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
           "id": "1165152329001244459",
           "name": "【财信吉祥人寿一期】【P1】生日同步，测试环境测试",
           "status": "pending",
@@ -3113,6 +3173,18 @@
           "effort": 8.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001243854",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001244457",
+          "name": "【财信吉祥人寿一期】【P1】SCRM认领标签，测试用例输出及评审",
+          "status": "done",
+          "begin": "2026-12-09",
+          "due": "2026-12-09",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001243845",
           "workspace_id": "65152329",
           "owner": "希希;"
         },
@@ -3142,10 +3214,15 @@
         }
       ],
       "daily_data": {
-        "2026-12-08": {
-          "hours": 14,
-          "task_count": 9,
+        "2026-12-09": {
+          "hours": 16,
+          "task_count": 5,
           "saturation": "overload"
+        },
+        "2026-12-08": {
+          "hours": 10,
+          "task_count": 8,
+          "saturation": "busy"
         },
         "2026-12-07": {
           "hours": 8,
@@ -3193,11 +3270,6 @@
           "saturation": "normal"
         },
         "2026-12-10": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-09": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -4415,12 +4487,12 @@
         },
         {
           "id": "1165152329001246476",
-          "name": "【重庆农商行】1.支持接口封装需求生产上线;2.重庆P15需求联调测试;3.支持重庆P14需求行内测试; ",
-          "status": "pending",
+          "name": "【重庆农商行】1.支持接口封装需求生产上线; 2.重庆P15需求自测; 3.支持重庆P14需求行内测试; ",
+          "status": "done",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001234546",
           "workspace_id": "65152329",
           "owner": "恒华;"
@@ -4500,15 +4572,15 @@
     }
   ],
   "summary": {
-    "total_tasks": 293,
+    "total_tasks": 299,
     "by_status": {
-      "pending": 72,
-      "done": 187,
-      "overdue": 34
+      "done": 197,
+      "pending": 69,
+      "overdue": 33
     },
     "by_week": {
+      "2026-12-07": 103,
       "2026-12-14": 21,
-      "2026-12-07": 97,
       "2026-11-30": 170,
       "2026-12-21": 5
     }
