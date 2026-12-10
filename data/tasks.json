@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-10 12:30:55",
+  "update_time": "2026-12-10 19:18:42",
   "date_range": {
     "start": "2026-11-30",
     "end": "2027-01-10",
@@ -9,7 +9,7 @@
     {
       "name": "迷雾;",
       "avatar": "迷",
-      "task_count": 17,
+      "task_count": 25,
       "tasks": [
         {
           "id": "1165152329001244271",
@@ -110,11 +110,11 @@
         {
           "id": "1165152329001244309",
           "name": "【日照银行一期】客户认证对接手机银行推送认证数据开发",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-04",
           "due": "2026-12-04",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001228502",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -122,11 +122,11 @@
         {
           "id": "1165152329001245942",
           "name": "【日照银行一期】生产环境上线分支行试点问题处理",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-07",
           "due": "2026-12-07",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001220052",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -134,11 +134,11 @@
         {
           "id": "1165152329001245943",
           "name": "【中邮证券二期】【变更优化】MOT后台统计及MOT转线索增加任务摘要字段显示测试环境调试及对接",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-08",
           "due": "2026-12-08",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001243903",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -146,11 +146,11 @@
         {
           "id": "1165152329001245948",
           "name": "【日照银行一期】一阶段上线事项处理及二阶段事项沟通",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 2.0,
-          "effort_completed": 0.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001237283",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -158,11 +158,11 @@
         {
           "id": "1165152329001245947",
           "name": "【国投证券三期】投顾助手会存对接改造事项跟进",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 2.0,
-          "effort_completed": 0.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001241907",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -170,11 +170,11 @@
         {
           "id": "1165152329001245944",
           "name": "【东莞证券】定制功能实现推进",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-09",
           "due": "2026-12-09",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001242951",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -182,11 +182,11 @@
         {
           "id": "1165152329001245951",
           "name": "【国投证券三期】【安全】智能名片安全改造技术方案评审及进展推进",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-10",
           "due": "2026-12-10",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238801",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -194,11 +194,11 @@
         {
           "id": "1165152329001245950",
           "name": "【中邮证券二期】企微管家技术咨询支持及其他事项处理",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-10",
           "due": "2026-12-10",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001201516",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -214,9 +214,130 @@
           "story_id": "1165152329001237283",
           "workspace_id": "65152329",
           "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246921",
+          "name": "【国投证券三期】国投MOT消息上游下发脏数据清理方案梳理",
+          "status": "pending",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238798",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246920",
+          "name": "【国投证券三期】国投证券安全事故报告编写及流水线镜像仓库变更",
+          "status": "pending",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238801",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246923",
+          "name": "【东莞证券】定开需求事项处理",
+          "status": "pending",
+          "begin": "2026-12-15",
+          "due": "2026-12-15",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001243091",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246922",
+          "name": "【日照银行一期】日照银行一阶段遗留问题及二阶段功能跟进处理",
+          "status": "pending",
+          "begin": "2026-12-15",
+          "due": "2026-12-15",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001237283",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246924",
+          "name": "【国投证券三期】客户上游系统下发MOT脏数据清理",
+          "status": "pending",
+          "begin": "2026-12-16",
+          "due": "2026-12-16",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001229267",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246926",
+          "name": "【东莞证券】一客一链定制对接技术支持",
+          "status": "pending",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001243091",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246925",
+          "name": "【中邮证券二期】中邮证券技术支持及二期优化功能处理",
+          "status": "pending",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001201516",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001246927",
+          "name": "【日照银行一期】客户相关问题处理及二阶段需求跟进",
+          "status": "pending",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001237283",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
         }
       ],
       "daily_data": {
+        "2026-12-18": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-17": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
+        "2026-12-16": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-15": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
+        "2026-12-14": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
         "2026-12-11": {
           "hours": 8,
           "task_count": 1,
@@ -4668,15 +4789,15 @@
     }
   ],
   "summary": {
-    "total_tasks": 307,
+    "total_tasks": 315,
     "by_status": {
-      "done": 210,
-      "pending": 55,
-      "overdue": 42
+      "pending": 61,
+      "done": 218,
+      "overdue": 36
     },
     "by_week": {
+      "2026-12-14": 32,
       "2026-12-07": 108,
-      "2026-12-14": 24,
       "2026-11-30": 170,
       "2026-12-21": 5
     }
