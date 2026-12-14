@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 04:06:24",
+  "update_time": "2026-12-14 11:57:54",
   "date_range": {
     "start": "2026-12-07",
     "end": "2027-01-17",
@@ -260,7 +260,7 @@
     {
       "name": "翔宇;",
       "avatar": "翔",
-      "task_count": 20,
+      "task_count": 22,
       "tasks": [
         {
           "id": "1165152329001246627",
@@ -419,6 +419,30 @@
           "owner": "翔宇;"
         },
         {
+          "id": "1165152329001247735",
+          "name": "烟台银行-上线后一年维保支持-安全问题支持",
+          "status": "done",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 0.5,
+          "effort_completed": 0.5,
+          "story_id": "1165152329001231922",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
+          "id": "1165152329001247734",
+          "name": "【晋商银行三期】项目管理支持-12月份版本跟进",
+          "status": "done",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001235698",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
           "id": "1165152329001246247",
           "name": "【财信吉祥人寿一期】【P1】职域员工标签控制可见范围",
           "status": "pending",
@@ -504,6 +528,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-14": {
+          "hours": 10,
+          "task_count": 3,
+          "saturation": "busy"
+        },
         "2026-12-11": {
           "hours": 9,
           "task_count": 2,
@@ -555,11 +584,6 @@
           "saturation": "normal"
         },
         "2026-12-15": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-14": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -2285,7 +2309,7 @@
     {
       "name": "希希;",
       "avatar": "希",
-      "task_count": 34,
+      "task_count": 35,
       "tasks": [
         {
           "id": "1165152329001246634",
@@ -2588,13 +2612,25 @@
           "owner": "希希;"
         },
         {
-          "id": "1165152329001244461",
-          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报），测试环境测试",
-          "status": "pending",
+          "id": "1165152329001247733",
+          "name": "【东证期货AI】对内智能问答机器人（20人天），内部机器人调整后测试",
+          "status": "done",
           "begin": "2026-12-14",
           "due": "2026-12-14",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001226193",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001244461",
+          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报），测试环境测试",
+          "status": "done",
+          "begin": "2026-12-14",
+          "due": "2026-12-14",
+          "effort": 4.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001241712",
           "workspace_id": "65152329",
           "owner": "希希;"
@@ -2697,6 +2733,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-14": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
         "2026-12-11": {
           "hours": 8,
           "task_count": 3,
@@ -2760,11 +2801,6 @@
         "2026-12-07": {
           "hours": 8,
           "task_count": 4,
-          "saturation": "normal"
-        },
-        "2026-12-14": {
-          "hours": 8,
-          "task_count": 1,
           "saturation": "normal"
         }
       }
@@ -3997,15 +4033,15 @@
     }
   ],
   "summary": {
-    "total_tasks": 259,
+    "total_tasks": 262,
     "by_status": {
-      "done": 157,
-      "pending": 89,
+      "done": 161,
+      "pending": 88,
       "overdue": 13
     },
     "by_week": {
+      "2026-12-14": 72,
       "2026-12-07": 170,
-      "2026-12-14": 69,
       "2026-12-21": 17,
       "2027-01-11": 2,
       "2026-12-28": 1
