@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-16 06:19:14",
+  "update_time": "2026-12-16 10:47:57",
   "date_range": {
     "start": "2026-12-07",
     "end": "2027-01-17",
@@ -260,7 +260,7 @@
     {
       "name": "翔宇;",
       "avatar": "翔",
-      "task_count": 23,
+      "task_count": 24,
       "tasks": [
         {
           "id": "1165152329001246627",
@@ -455,13 +455,25 @@
           "owner": "翔宇;"
         },
         {
+          "id": "1165152329001247849",
+          "name": "【财信吉祥人寿一期】【P1】AI中台对接-预演支持",
+          "status": "done",
+          "begin": "2026-12-15",
+          "due": "2026-12-15",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001240686",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
           "id": "1165152329001247823",
           "name": "【晋商银行三期】[标品]群发客户支持创建人群包(导入客户ID、客户号)(37人天)-上线支持",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-15",
           "due": "2026-12-15",
           "effort": 1.0,
-          "effort_completed": 0.0,
+          "effort_completed": 1.0,
           "story_id": "1165152329001238595",
           "workspace_id": "65152329",
           "owner": "翔宇;"
@@ -469,11 +481,11 @@
         {
           "id": "1165152329001246251",
           "name": "【财信吉祥人寿一期】【P1】职域客户标签控制可见范围",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-15",
           "due": "2026-12-15",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 4.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001243853",
           "workspace_id": "65152329",
           "owner": "翔宇;"
@@ -542,7 +554,7 @@
       "daily_data": {
         "2026-12-15": {
           "hours": 9,
-          "task_count": 2,
+          "task_count": 3,
           "saturation": "busy"
         },
         "2026-12-14": {
@@ -4044,12 +4056,12 @@
         },
         {
           "id": "1165152329001247584",
-          "name": "【重庆农商行】1.重庆P15需求提测;2.重庆P15需求测试;",
-          "status": "pending",
+          "name": "【重庆农商行】1.支持行内需求测试; 2.配合行内机构号调整问题排查; 3.AI小秘书需求行内AI中台接口参数调整;",
+          "status": "done",
           "begin": "2026-12-16",
           "due": "2026-12-16",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001234546",
           "workspace_id": "65152329",
           "owner": "恒华;"
@@ -4129,14 +4141,14 @@
     }
   ],
   "summary": {
-    "total_tasks": 270,
+    "total_tasks": 271,
     "by_status": {
-      "done": 174,
-      "overdue": 38,
-      "pending": 58
+      "done": 178,
+      "pending": 57,
+      "overdue": 36
     },
     "by_week": {
-      "2026-12-14": 80,
+      "2026-12-14": 81,
       "2026-12-07": 170,
       "2026-12-21": 17,
       "2027-01-11": 2,
