@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-17 10:49:01",
+  "update_time": "2026-12-17 16:09:36",
   "date_range": {
     "start": "2026-12-07",
     "end": "2027-01-17",
@@ -9,7 +9,7 @@
     {
       "name": "迷雾;",
       "avatar": "迷",
-      "task_count": 16,
+      "task_count": 23,
       "tasks": [
         {
           "id": "1165152329001245942",
@@ -98,11 +98,11 @@
         {
           "id": "1165152329001245953",
           "name": "【日照银行一期】项目事项处理及出差路上",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-11",
           "due": "2026-12-11",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001237283",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -110,11 +110,11 @@
         {
           "id": "1165152329001246921",
           "name": "【国投证券三期】国投MOT消息上游下发脏数据清理方案梳理",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-14",
           "due": "2026-12-14",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238798",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -122,11 +122,11 @@
         {
           "id": "1165152329001246920",
           "name": "【国投证券三期】国投证券安全事故报告编写及流水线镜像仓库变更",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-14",
           "due": "2026-12-14",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238801",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -134,11 +134,11 @@
         {
           "id": "1165152329001246923",
           "name": "【东莞证券】定开需求事项处理",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-15",
           "due": "2026-12-15",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001243091",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -146,11 +146,11 @@
         {
           "id": "1165152329001246922",
           "name": "【日照银行一期】日照银行一阶段遗留问题及二阶段功能跟进处理",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-15",
           "due": "2026-12-15",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001237283",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -158,11 +158,11 @@
         {
           "id": "1165152329001246924",
           "name": "【国投证券三期】客户上游系统下发MOT脏数据清理",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-16",
           "due": "2026-12-16",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001229267",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -170,11 +170,11 @@
         {
           "id": "1165152329001246926",
           "name": "【东莞证券】一客一链定制对接技术支持",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-17",
           "due": "2026-12-17",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001243091",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -182,11 +182,11 @@
         {
           "id": "1165152329001246925",
           "name": "【中邮证券二期】中邮证券技术支持及二期优化功能处理",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-17",
           "due": "2026-12-17",
           "effort": 4.0,
-          "effort_completed": 0.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001201516",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -202,9 +202,118 @@
           "story_id": "1165152329001237283",
           "workspace_id": "65152329",
           "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247972",
+          "name": "【日照银行一期】【P2】群发任务接口封装开发",
+          "status": "pending",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247034",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247974",
+          "name": "【日照银行一期】【P2】客户认证页，增加三要素输错每日5次的限制",
+          "status": "pending",
+          "begin": "2026-12-22",
+          "due": "2026-12-22",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247038",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247977",
+          "name": "【日照银行一期】【P2】好友数据实时同步会行内统一客户中心",
+          "status": "pending",
+          "begin": "2026-12-23",
+          "due": "2026-12-23",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247033",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247979",
+          "name": "【国投证券三期】【零售】需求支持",
+          "status": "pending",
+          "begin": "2026-12-24",
+          "due": "2026-12-24",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238794",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247978",
+          "name": "【日照银行一期】【P2】产品库数据同步优化技术方案输出",
+          "status": "pending",
+          "begin": "2026-12-24",
+          "due": "2026-12-24",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247041",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247981",
+          "name": "【日照银行一期】【P2】产品库数据同步优化开发",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247041",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
+        },
+        {
+          "id": "1165152329001247980",
+          "name": "【国投证券三期】定制需求上线事项推进",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 4.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001238801",
+          "workspace_id": "65152329",
+          "owner": "迷雾;"
         }
       ],
       "daily_data": {
+        "2026-12-25": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
+        "2026-12-24": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
+        "2026-12-23": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-22": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-21": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
         "2026-12-18": {
           "hours": 8,
           "task_count": 1,
@@ -260,7 +369,7 @@
     {
       "name": "翔宇;",
       "avatar": "翔",
-      "task_count": 24,
+      "task_count": 28,
       "tasks": [
         {
           "id": "1165152329001246627",
@@ -491,44 +600,56 @@
           "owner": "翔宇;"
         },
         {
-          "id": "1165152329001246253",
-          "name": "【财信吉祥人寿一期】【P1】职域客户群标签控制可见范围",
-          "status": "overdue",
+          "id": "1165152329001247993",
+          "name": "【财信吉祥人寿一期】【P1】职域客户标签控制可见范围-权限管理组隔离",
+          "status": "done",
           "begin": "2026-12-16",
           "due": "2026-12-16",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001243852",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001243853",
           "workspace_id": "65152329",
           "owner": "翔宇;"
         },
         {
-          "id": "1165152329001247352",
-          "name": "【财信吉祥人寿一期】【P1】续期与证件到期提醒-数据对接",
-          "status": "pending",
+          "id": "1165152329001247992",
+          "name": "【财信吉祥人寿一期】【P1】AI中台对接-半决赛现场技术支持",
+          "status": "done",
+          "begin": "2026-12-16",
+          "due": "2026-12-16",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001240686",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
+          "id": "1165152329001247991",
+          "name": "【财信吉祥人寿一期】【P1】智能营销系统活动轨迹上报-营销素材跳转支持",
+          "status": "done",
           "begin": "2026-12-17",
           "due": "2026-12-17",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001247040",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001243856",
           "workspace_id": "65152329",
           "owner": "翔宇;"
         },
         {
-          "id": "1165152329001247353",
-          "name": "【财信吉祥人寿一期】【P1】续期与证件到期提醒-数据对接",
-          "status": "pending",
-          "begin": "2026-12-18",
-          "due": "2026-12-18",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001247040",
+          "id": "1165152329001247990",
+          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报）-OA工号支持",
+          "status": "done",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 3.0,
+          "effort_completed": 3.0,
+          "story_id": "1165152329001241712",
           "workspace_id": "65152329",
           "owner": "翔宇;"
         },
         {
-          "id": "1165152329001247354",
-          "name": "【财信吉祥人寿一期】【P1】职域客户群标签控制可见范围-定开对接",
+          "id": "1165152329001246253",
+          "name": "【财信吉祥人寿一期】【P1】职域客户标签控制可见范围",
           "status": "pending",
           "begin": "2026-12-21",
           "due": "2026-12-21",
@@ -539,11 +660,47 @@
           "owner": "翔宇;"
         },
         {
-          "id": "1165152329001247356",
-          "name": "【财信吉祥人寿一期】【P1】职域客户群标签控制可见范围-定开对接",
+          "id": "1165152329001247352",
+          "name": "【财信吉祥人寿一期】【P1】续期与证件到期提醒-数据对接",
           "status": "pending",
           "begin": "2026-12-22",
           "due": "2026-12-22",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247040",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
+          "id": "1165152329001247353",
+          "name": "【财信吉祥人寿一期】【P1】续期与证件到期提醒-数据对接",
+          "status": "pending",
+          "begin": "2026-12-23",
+          "due": "2026-12-23",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247040",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
+          "id": "1165152329001247354",
+          "name": "【财信吉祥人寿一期】【P1】职域客户群标签控制可见范围-定开对接",
+          "status": "pending",
+          "begin": "2026-12-24",
+          "due": "2026-12-24",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001243852",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
+          "id": "1165152329001247356",
+          "name": "【财信吉祥人寿一期】【P1】职域客户群标签控制可见范围-定开对接",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
           "effort": 8.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001243852",
@@ -552,6 +709,16 @@
         }
       ],
       "daily_data": {
+        "2026-12-16": {
+          "hours": 8,
+          "task_count": 2,
+          "saturation": "normal"
+        },
+        "2026-12-17": {
+          "hours": 4,
+          "task_count": 2,
+          "saturation": "low"
+        },
         "2026-12-15": {
           "hours": 9,
           "task_count": 3,
@@ -567,22 +734,22 @@
           "task_count": 2,
           "saturation": "busy"
         },
+        "2026-12-25": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-24": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-23": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
         "2026-12-22": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-21": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-18": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-17": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -607,7 +774,7 @@
           "task_count": 4,
           "saturation": "busy"
         },
-        "2026-12-16": {
+        "2026-12-21": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -2393,7 +2560,7 @@
     {
       "name": "希希;",
       "avatar": "希",
-      "task_count": 40,
+      "task_count": 48,
       "tasks": [
         {
           "id": "1165152329001246634",
@@ -2804,14 +2971,62 @@
           "owner": "希希;"
         },
         {
-          "id": "1165152329001247197",
-          "name": "【东证期货AI】对客智能问答（43人天），上次演示记录文档中场景全量复测一轮",
-          "status": "pending",
+          "id": "1165152329001247955",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天），售后池标签筛选、群发等问题测试环境验证",
+          "status": "done",
           "begin": "2026-12-17",
           "due": "2026-12-17",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001226192",
+          "effort": 0.5,
+          "effort_completed": 0.5,
+          "story_id": "1165152329001216732",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247954",
+          "name": "【日照银行一期】企微管家私有化生产环境部署，tapd遗留问题回归",
+          "status": "done",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 0.5,
+          "effort_completed": 0.5,
+          "story_id": "1165152329001220052",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247953",
+          "name": "【财信吉祥人寿一期】【P1】人群包按渠道创建（需求变更），根据对接文档整理测试场景，测试数据准备，联系标签系统老师推送数据",
+          "status": "done",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001246756",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247952",
+          "name": "【财信吉祥人寿一期】【P1】投诉系统对接（聊天记录取证上报），查询工单接口增加员工工号之后相关场景测试",
+          "status": "done",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001241712",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247951",
+          "name": "【中信信托一期】【P0】【合入26.05基线】组合素材风险等级配置与客户适当性匹配规则优化，业务测试提出的问题验证",
+          "status": "done",
+          "begin": "2026-12-17",
+          "due": "2026-12-17",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001240003",
           "workspace_id": "65152329",
           "owner": "希希;"
         },
@@ -2874,9 +3089,67 @@
           "story_id": "1165152329001243852",
           "workspace_id": "65152329",
           "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247959",
+          "name": "【日照银行一期】群发任务支持excel方式导入创建人群包，支持输入客户号匹配人群，测试环境测试",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 2.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247075",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247958",
+          "name": "【日照银行一期】【P2】移动端首页增加认证客户，新增认证客户等指标，测试用例输出",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 2.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247036",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247957",
+          "name": "【东证期货AI】对客智能问答（43人天），演示问题修改后复测",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 2.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001226192",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247956",
+          "name": "【晋商银行三期】【合入25.8基线】【人群包】支持在页面导入创建人群包，晋商测试环境测试",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 2.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001246668",
+          "workspace_id": "65152329",
+          "owner": "希希;"
         }
       ],
       "daily_data": {
+        "2026-12-25": {
+          "hours": 8,
+          "task_count": 4,
+          "saturation": "normal"
+        },
+        "2026-12-17": {
+          "hours": 8,
+          "task_count": 5,
+          "saturation": "normal"
+        },
         "2026-12-16": {
           "hours": 8,
           "task_count": 2,
@@ -2913,11 +3186,6 @@
           "saturation": "normal"
         },
         "2026-12-21": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-17": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -4241,16 +4509,16 @@
     }
   ],
   "summary": {
-    "total_tasks": 281,
+    "total_tasks": 300,
     "by_status": {
-      "done": 198,
-      "pending": 39,
-      "overdue": 44
+      "done": 215,
+      "pending": 48,
+      "overdue": 37
     },
     "by_week": {
-      "2026-12-14": 89,
+      "2026-12-14": 94,
+      "2026-12-21": 31,
       "2026-12-07": 172,
-      "2026-12-21": 17,
       "2027-01-11": 2,
       "2026-12-28": 1
     }
