@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-18 10:22:56",
+  "update_time": "2026-12-18 15:59:52",
   "date_range": {
     "start": "2026-12-07",
     "end": "2027-01-17",
@@ -369,7 +369,7 @@
     {
       "name": "翔宇;",
       "avatar": "翔",
-      "task_count": 30,
+      "task_count": 31,
       "tasks": [
         {
           "id": "1165152329001246627",
@@ -648,6 +648,18 @@
           "owner": "翔宇;"
         },
         {
+          "id": "1165152329001248717",
+          "name": "【财信吉祥人寿一期】【P1】职域员工标签控制可见范围-开发+自测联调",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 8.0,
+          "effort_completed": 8.0,
+          "story_id": "1165152329001243851",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
           "id": "1165152329001246253",
           "name": "【财信吉祥人寿一期】【P1】职域客户标签控制可见范围",
           "status": "pending",
@@ -733,6 +745,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-18": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
         "2026-12-22": {
           "hours": 16,
           "task_count": 3,
@@ -1538,7 +1555,7 @@
     {
       "name": "左耳;",
       "avatar": "左",
-      "task_count": 36,
+      "task_count": 37,
       "tasks": [
         {
           "id": "1165152329001247590",
@@ -1901,6 +1918,18 @@
           "owner": "左耳;"
         },
         {
+          "id": "1165152329001248675",
+          "name": "【中信信托一期】【P0】单点登录（10人天）-UAT优化、项目进展沟通",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001233160",
+          "workspace_id": "65152329",
+          "owner": "左耳;"
+        },
+        {
           "id": "1165152329001248592",
           "name": "【香港AIA一期】通讯录导入与企微同步（25人天）-员工标签调整",
           "status": "pending",
@@ -1974,6 +2003,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-18": {
+          "hours": 2,
+          "task_count": 1,
+          "saturation": "low"
+        },
         "2026-12-14": {
           "hours": 9,
           "task_count": 3,
@@ -3008,7 +3042,7 @@
     {
       "name": "云燕;",
       "avatar": "云",
-      "task_count": 33,
+      "task_count": 37,
       "tasks": [
         {
           "id": "1165152329001246722",
@@ -3251,6 +3285,54 @@
           "owner": "云燕;"
         },
         {
+          "id": "1165152329001248716",
+          "name": "【中航证券四期】企微管家生产环境部署 pm-周会，及生产问题跟进",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001240208",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001248715",
+          "name": "【南宁市区联社一期】企微管家生产环境部署 pm-项目周会",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001235861",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001248714",
+          "name": "【香港AIA一期】公告功能合并AIA 合入基线支持项目上线",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001246746",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001248713",
+          "name": "【国投证券三期】【零售】完善国投客户画像（10人天） 提测支持",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001238798",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
           "id": "1165152329001247065",
           "name": "【财信吉祥人寿一期】【P1】SCRM认领标签 功能开发",
           "status": "pending",
@@ -3408,6 +3490,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-18": {
+          "hours": 17,
+          "task_count": 5,
+          "saturation": "overload"
+        },
         "2026-12-29": {
           "hours": 16,
           "task_count": 2,
@@ -3462,11 +3549,6 @@
           "hours": 16,
           "task_count": 2,
           "saturation": "overload"
-        },
-        "2026-12-18": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
         },
         "2026-12-10": {
           "hours": 9,
@@ -4158,7 +4240,7 @@
     {
       "name": "盘古;",
       "avatar": "盘",
-      "task_count": 46,
+      "task_count": 47,
       "tasks": [
         {
           "id": "1165152329001247238",
@@ -4581,6 +4663,18 @@
           "owner": "盘古;"
         },
         {
+          "id": "1165152329001248712",
+          "name": "【香港AIA一期】公告功能合并AIA-测试&生产环境发布",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001246746",
+          "workspace_id": "65152329",
+          "owner": "盘古;"
+        },
+        {
           "id": "1165152329001248417",
           "name": "【江海证券一期】企微管家私有化-生产环境部署-项目例会同步，漏洞处理",
           "status": "done",
@@ -4714,6 +4808,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-18": {
+          "hours": 9,
+          "task_count": 4,
+          "saturation": "busy"
+        },
         "2026-12-23": {
           "hours": 16,
           "task_count": 3,
@@ -4728,11 +4827,6 @@
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
-        },
-        "2026-12-18": {
-          "hours": 7,
-          "task_count": 3,
-          "saturation": "low"
         },
         "2026-12-17": {
           "hours": 8,
@@ -6204,14 +6298,14 @@
     }
   ],
   "summary": {
-    "total_tasks": 415,
+    "total_tasks": 422,
     "by_status": {
-      "done": 299,
+      "done": 306,
       "pending": 107,
       "overdue": 9
     },
     "by_week": {
-      "2026-12-14": 138,
+      "2026-12-14": 145,
       "2026-12-21": 84,
       "2026-12-07": 176,
       "2026-12-28": 10,
