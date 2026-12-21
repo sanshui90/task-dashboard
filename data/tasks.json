@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-21 11:34:31",
+  "update_time": "2026-12-21 19:36:55",
   "date_range": {
     "start": "2026-12-14",
     "end": "2027-01-24",
@@ -1996,18 +1996,6 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001247065",
-          "name": "【财信吉祥人寿一期】【P1】SCRM认领标签 功能开发",
-          "status": "overdue",
-          "begin": "2026-12-18",
-          "due": "2026-12-18",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001243845",
-          "workspace_id": "65152329",
-          "owner": "云燕;"
-        },
-        {
           "id": "1165152329001242594",
           "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能联调",
           "status": "done",
@@ -2032,6 +2020,18 @@
           "owner": "云燕;"
         },
         {
+          "id": "1165152329001247065",
+          "name": "【财信吉祥人寿一期】【P1】SCRM认领标签 测试环境发布及提测",
+          "status": "done",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 5.0,
+          "effort_completed": 5.0,
+          "story_id": "1165152329001243845",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
           "id": "1165152329001242591",
           "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能联调",
           "status": "pending",
@@ -2044,26 +2044,26 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001247077",
-          "name": "【重庆农商行三期】【P15】AI小助手新增热点问题(19人天) 功能开发",
-          "status": "pending",
-          "begin": "2026-12-22",
-          "due": "2026-12-22",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001242911",
+          "id": "1165152329001242589",
+          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 测试环境发布及问题处理",
+          "status": "done",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 5.0,
+          "effort_completed": 5.0,
+          "story_id": "1165152329001238794",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001242589",
-          "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 功能联调",
-          "status": "pending",
-          "begin": "2026-12-23",
-          "due": "2026-12-23",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238794",
+          "id": "1165152329001247077",
+          "name": "【重庆农商行三期】【P15】AI小助手新增热点问题(19人天) 功能开发",
+          "status": "done",
+          "begin": "2026-12-22",
+          "due": "2026-12-22",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001242911",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
@@ -2154,9 +2154,9 @@
       ],
       "daily_data": {
         "2026-12-18": {
-          "hours": 17,
-          "task_count": 5,
-          "saturation": "overload"
+          "hours": 9,
+          "task_count": 4,
+          "saturation": "busy"
         },
         "2026-12-29": {
           "hours": 16,
@@ -2194,21 +2194,16 @@
           "saturation": "busy"
         },
         "2026-12-22": {
-          "hours": 8,
+          "hours": 1,
           "task_count": 1,
-          "saturation": "normal"
+          "saturation": "low"
         },
         "2026-12-21": {
-          "hours": 16,
-          "task_count": 2,
+          "hours": 26,
+          "task_count": 4,
           "saturation": "overload"
         },
         "2026-12-20": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-23": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -3857,13 +3852,13 @@
   "summary": {
     "total_tasks": 248,
     "by_status": {
-      "done": 142,
-      "pending": 97,
-      "overdue": 9
+      "done": 145,
+      "pending": 95,
+      "overdue": 8
     },
     "by_week": {
-      "2026-12-21": 86,
-      "2026-12-14": 145,
+      "2026-12-21": 87,
+      "2026-12-14": 144,
       "2026-12-28": 10,
       "2027-01-11": 2,
       "2027-01-04": 5
