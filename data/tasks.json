@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-21 03:35:38",
+  "update_time": "2026-12-21 11:34:31",
   "date_range": {
     "start": "2026-12-14",
     "end": "2027-01-24",
@@ -248,7 +248,7 @@
     {
       "name": "翔宇;",
       "avatar": "翔",
-      "task_count": 18,
+      "task_count": 19,
       "tasks": [
         {
           "id": "1165152329001247735",
@@ -383,13 +383,25 @@
           "owner": "翔宇;"
         },
         {
-          "id": "1165152329001246253",
-          "name": "【财信吉祥人寿一期】【P1】职域客户标签控制可见范围",
-          "status": "pending",
+          "id": "1165152329001248825",
+          "name": "【晋商银行三期】项目管理支持-代码走查报告+评审文档",
+          "status": "done",
           "begin": "2026-12-21",
           "due": "2026-12-21",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001235698",
+          "workspace_id": "65152329",
+          "owner": "翔宇;"
+        },
+        {
+          "id": "1165152329001246253",
+          "name": "【财信吉祥人寿一期】【P1】职域客户标签控制可见范围",
+          "status": "done",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 5.0,
+          "effort_completed": 5.0,
           "story_id": "1165152329001243852",
           "workspace_id": "65152329",
           "owner": "翔宇;"
@@ -468,6 +480,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-21": {
+          "hours": 9,
+          "task_count": 2,
+          "saturation": "busy"
+        },
         "2026-12-18": {
           "hours": 8,
           "task_count": 1,
@@ -509,11 +526,6 @@
           "saturation": "normal"
         },
         "2026-12-23": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-21": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -2206,7 +2218,7 @@
     {
       "name": "希希;",
       "avatar": "希",
-      "task_count": 23,
+      "task_count": 24,
       "tasks": [
         {
           "id": "1165152329001247733",
@@ -2377,26 +2389,38 @@
           "owner": "希希;"
         },
         {
-          "id": "1165152329001247188",
-          "name": "【财信吉祥人寿一期】【P1】人群包按渠道创建（需求变更）测试环境测试",
-          "status": "overdue",
-          "begin": "2026-12-18",
-          "due": "2026-12-18",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001246756",
+          "id": "1165152329001248848",
+          "name": "【晋商银行三期】【合入25.8基线】打标签提醒优化:增加未打标签客户占比，按照项目标准整理主流程用例及测试环境测试",
+          "status": "done",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001246669",
           "workspace_id": "65152329",
           "owner": "希希;"
         },
         {
-          "id": "1165152329001247209",
-          "name": "【财信吉祥人寿一期】【P1】SCRM认领标签，测试环境测试",
-          "status": "pending",
+          "id": "1165152329001247956",
+          "name": "【晋商银行三期】【合入25.8基线】【人群包】支持在页面导入创建人群包，晋商测试环境测试，按照项目用例模板整理主流程用例",
+          "status": "done",
           "begin": "2026-12-21",
           "due": "2026-12-21",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001243845",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001246668",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247188",
+          "name": "【财信吉祥人寿一期】【P1】人群包按渠道创建（需求变更）用例输出及测试环境测试",
+          "status": "done",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001246756",
           "workspace_id": "65152329",
           "owner": "希希;"
         },
@@ -2409,6 +2433,18 @@
           "effort": 8.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001243853",
+          "workspace_id": "65152329",
+          "owner": "希希;"
+        },
+        {
+          "id": "1165152329001247209",
+          "name": "【财信吉祥人寿一期】【P1】SCRM认领标签，测试环境测试",
+          "status": "pending",
+          "begin": "2026-12-22",
+          "due": "2026-12-22",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001243845",
           "workspace_id": "65152329",
           "owner": "希希;"
         },
@@ -2471,25 +2507,18 @@
           "story_id": "1165152329001226192",
           "workspace_id": "65152329",
           "owner": "希希;"
-        },
-        {
-          "id": "1165152329001247956",
-          "name": "【晋商银行三期】【合入25.8基线】【人群包】支持在页面导入创建人群包，晋商测试环境测试",
-          "status": "pending",
-          "begin": "2026-12-25",
-          "due": "2026-12-25",
-          "effort": 2.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001246668",
-          "workspace_id": "65152329",
-          "owner": "希希;"
         }
       ],
       "daily_data": {
-        "2026-12-25": {
+        "2026-12-21": {
           "hours": 8,
-          "task_count": 4,
+          "task_count": 3,
           "saturation": "normal"
+        },
+        "2026-12-25": {
+          "hours": 6,
+          "task_count": 3,
+          "saturation": "low"
         },
         "2026-12-17": {
           "hours": 8,
@@ -2522,19 +2551,9 @@
           "saturation": "normal"
         },
         "2026-12-22": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-21": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-18": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
+          "hours": 16,
+          "task_count": 2,
+          "saturation": "overload"
         }
       }
     },
@@ -3722,12 +3741,12 @@
         },
         {
           "id": "1165152329001248661",
-          "name": "【重庆农商行】1.重庆P15一批次需求联调;2.重庆P15二批次需求开发;",
-          "status": "pending",
+          "name": "【重庆农商行】1.重庆P15一批次需求联调; 2.重庆P15二批次需求开发; 3.重庆生产问题排查; 4.重庆P14缺陷修复;",
+          "status": "done",
           "begin": "2026-12-21",
           "due": "2026-12-21",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001234546",
           "workspace_id": "65152329",
           "owner": "恒华;"
@@ -3836,15 +3855,15 @@
     }
   ],
   "summary": {
-    "total_tasks": 246,
+    "total_tasks": 248,
     "by_status": {
-      "done": 136,
-      "pending": 100,
-      "overdue": 10
+      "done": 142,
+      "pending": 97,
+      "overdue": 9
     },
     "by_week": {
-      "2026-12-14": 146,
-      "2026-12-21": 83,
+      "2026-12-21": 86,
+      "2026-12-14": 145,
       "2026-12-28": 10,
       "2027-01-11": 2,
       "2027-01-04": 5
