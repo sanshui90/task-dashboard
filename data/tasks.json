@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-22 05:08:58",
+  "update_time": "2026-12-22 11:04:25",
   "date_range": {
     "start": "2026-12-14",
     "end": "2027-01-24",
@@ -3748,12 +3748,12 @@
         },
         {
           "id": "1165152329001248664",
-          "name": "【重庆农商行】1.重庆P15一批次需求提测;2.重庆P15二批次需求开发;",
-          "status": "pending",
+          "name": "【重庆农商行】1.重庆P15需求开发及联调; 2.重庆生产问题排查; 3.p14需求的缺陷修复; 4.行内代码扫描历史遗留缺陷修复;;",
+          "status": "done",
           "begin": "2026-12-22",
           "due": "2026-12-22",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001234546",
           "workspace_id": "65152329",
           "owner": "恒华;"
@@ -3852,8 +3852,8 @@
   "summary": {
     "total_tasks": 248,
     "by_status": {
-      "done": 145,
-      "pending": 81,
+      "done": 146,
+      "pending": 80,
       "overdue": 22
     },
     "by_week": {
