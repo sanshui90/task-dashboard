@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-24 11:13:07",
+  "update_time": "2026-12-24 16:55:38",
   "date_range": {
     "start": "2026-12-14",
     "end": "2027-01-24",
@@ -2006,7 +2006,7 @@
     {
       "name": "云燕;",
       "avatar": "云",
-      "task_count": 30,
+      "task_count": 33,
       "tasks": [
         {
           "id": "1165152329001247740",
@@ -2177,18 +2177,6 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001242591",
-          "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）功能联调",
-          "status": "overdue",
-          "begin": "2026-12-21",
-          "due": "2026-12-21",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001238762",
-          "workspace_id": "65152329",
-          "owner": "云燕;"
-        },
-        {
           "id": "1165152329001242589",
           "name": "【国投证券三期】【零售】AI总结对客服务记录（34人天） 测试环境发布及问题处理",
           "status": "done",
@@ -2321,55 +2309,128 @@
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001248104",
-          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标 功能开发",
-          "status": "pending",
+          "id": "1165152329001249240",
+          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标（10人天）方案输入，后端代码生成",
+          "status": "done",
           "begin": "2026-12-24",
           "due": "2026-12-24",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 5.0,
+          "effort_completed": 5.0,
           "story_id": "1165152329001247961",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001248444",
-          "name": "【金城银行三期】欢迎语千人千面（17人天） 功能开发",
-          "status": "pending",
-          "begin": "2026-12-28",
-          "due": "2026-12-28",
-          "effort": 8.0,
-          "effort_completed": 0.0,
-          "story_id": "1165152329001246299",
+          "id": "1165152329001242591",
+          "name": "【国投证券三期】【零售】销售挂接关系AI自动识别（40人天）会存跳转处理",
+          "status": "done",
+          "begin": "2026-12-24",
+          "due": "2026-12-24",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001238762",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
         {
-          "id": "1165152329001248446",
-          "name": "【金城银行三期】欢迎语千人千面（17人天）功能联调",
+          "id": "1165152329001249246",
+          "name": "【东证期货AI】AI一句话洞察&服务建议&服务话术（43人天） ui处理",
           "status": "pending",
-          "begin": "2026-12-29",
-          "due": "2026-12-29",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 3.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001226191",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001248104",
+          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标  前端功能开发",
+          "status": "pending",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
           "effort": 8.0,
           "effort_completed": 0.0,
-          "story_id": "1165152329001246299",
+          "story_id": "1165152329001247961",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
         {
           "id": "1165152329001248106",
-          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标 功能开发",
+          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标 功能测试",
           "status": "pending",
-          "begin": "2026-12-30",
-          "due": "2026-12-30",
+          "begin": "2026-12-28",
+          "due": "2026-12-28",
           "effort": 8.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001247961",
           "workspace_id": "65152329",
           "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001249245",
+          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标（10人天）提测问题处理及复测",
+          "status": "pending",
+          "begin": "2026-12-29",
+          "due": "2026-12-29",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247961",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001249247",
+          "name": "【财信吉祥人寿一期】【P1】续期与证件到期提醒：同步续期和证件到期人群包 功能开发",
+          "status": "pending",
+          "begin": "2026-12-30",
+          "due": "2026-12-30",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247040",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
+          "id": "1165152329001249248",
+          "name": "【财信吉祥人寿一期】【P1】续期与证件到期提醒：同步续期和证件到期人群包 功能开发",
+          "status": "pending",
+          "begin": "2026-12-31",
+          "due": "2026-12-31",
+          "effort": 8.0,
+          "effort_completed": 0.0,
+          "story_id": "1165152329001247040",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
         }
       ],
       "daily_data": {
+        "2026-12-31": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-30": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-25": {
+          "hours": 11,
+          "task_count": 2,
+          "saturation": "busy"
+        },
+        "2026-12-29": {
+          "hours": 8,
+          "task_count": 1,
+          "saturation": "normal"
+        },
+        "2026-12-24": {
+          "hours": 9,
+          "task_count": 2,
+          "saturation": "busy"
+        },
         "2026-12-23": {
           "hours": 10,
           "task_count": 6,
@@ -2385,22 +2446,7 @@
           "task_count": 4,
           "saturation": "busy"
         },
-        "2026-12-29": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
         "2026-12-28": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-30": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-24": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -2421,9 +2467,9 @@
           "saturation": "busy"
         },
         "2026-12-21": {
-          "hours": 18,
-          "task_count": 3,
-          "saturation": "overload"
+          "hours": 10,
+          "task_count": 2,
+          "saturation": "busy"
         },
         "2026-12-20": {
           "hours": 8,
@@ -3237,7 +3283,7 @@
     {
       "name": "阿政;",
       "avatar": "阿",
-      "task_count": 23,
+      "task_count": 27,
       "tasks": [
         {
           "id": "1165152329001247920",
@@ -3432,6 +3478,30 @@
           "owner": "阿政;"
         },
         {
+          "id": "1165152329001249252",
+          "name": "【银河证券三期】【26.5】企微管家生产环境升级（30人天）-银河证券配合处理内网域名问题",
+          "status": "done",
+          "begin": "2026-12-18",
+          "due": "2026-12-18",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001216732",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001249249",
+          "name": "【零跑三期】SCRM 下云技术支持事项（开发、测试、部署）-零跑生产环境服务器迁移云下机房部署中间件",
+          "status": "done",
+          "begin": "2026-12-21",
+          "due": "2026-12-21",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001238329",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
           "id": "1165152329001248212",
           "name": "【北京农商行】私有化定制-维保工作-修改交付文档",
           "status": "overdue",
@@ -3444,6 +3514,18 @@
           "owner": "阿政;"
         },
         {
+          "id": "1165152329001249250",
+          "name": "【零跑三期】SCRM 下云技术支持事项（开发、测试、部署）-零跑生产环境服务器迁移云下机房部署",
+          "status": "done",
+          "begin": "2026-12-22",
+          "due": "2026-12-22",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001238329",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
           "id": "1165152329001248214",
           "name": "【东莞证券26年维保】企微管家私有化维保-项目交付文档",
           "status": "overdue",
@@ -3452,6 +3534,18 @@
           "effort": 8.0,
           "effort_completed": 0.0,
           "story_id": "1165152329001197665",
+          "workspace_id": "65152329",
+          "owner": "阿政;"
+        },
+        {
+          "id": "1165152329001249251",
+          "name": "【零跑三期】SCRM 下云技术支持事项（开发、测试、部署）-零跑多云问题排查",
+          "status": "done",
+          "begin": "2026-12-23",
+          "due": "2026-12-23",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001238329",
           "workspace_id": "65152329",
           "owner": "阿政;"
         },
@@ -3517,22 +3611,27 @@
         }
       ],
       "daily_data": {
-        "2026-12-24": {
-          "hours": 8,
+        "2026-12-18": {
+          "hours": 2,
           "task_count": 1,
-          "saturation": "normal"
+          "saturation": "low"
         },
         "2026-12-23": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
+          "hours": 10,
+          "task_count": 2,
+          "saturation": "busy"
         },
         "2026-12-22": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
+          "hours": 12,
+          "task_count": 2,
+          "saturation": "busy"
         },
         "2026-12-21": {
+          "hours": 12,
+          "task_count": 2,
+          "saturation": "busy"
+        },
+        "2026-12-24": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -4132,16 +4231,16 @@
     }
   ],
   "summary": {
-    "total_tasks": 269,
+    "total_tasks": 276,
     "by_status": {
-      "done": 180,
-      "pending": 46,
-      "overdue": 43
+      "done": 186,
+      "pending": 48,
+      "overdue": 42
     },
     "by_week": {
-      "2026-12-21": 104,
-      "2026-12-14": 146,
-      "2026-12-28": 8,
+      "2026-12-14": 147,
+      "2026-12-21": 109,
+      "2026-12-28": 9,
       "2027-01-04": 9,
       "2027-01-11": 2
     }
