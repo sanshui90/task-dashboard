@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 11:22:33",
+  "update_time": "2026-12-25 16:57:06",
   "date_range": {
     "start": "2026-12-14",
     "end": "2027-01-24",
@@ -2758,7 +2758,7 @@
     {
       "name": "云燕;",
       "avatar": "云",
-      "task_count": 34,
+      "task_count": 35,
       "tasks": [
         {
           "id": "1165152329001247740",
@@ -3097,25 +3097,37 @@
           "owner": "云燕;"
         },
         {
+          "id": "1165152329001250264",
+          "name": "【国投证券三期】【零售】销售挂接关系自动识别（40人天） 会存跳转处理支持",
+          "status": "done",
+          "begin": "2026-12-25",
+          "due": "2026-12-25",
+          "effort": 4.0,
+          "effort_completed": 4.0,
+          "story_id": "1165152329001238762",
+          "workspace_id": "65152329",
+          "owner": "云燕;"
+        },
+        {
           "id": "1165152329001249246",
           "name": "【东证期货AI】AI一句话洞察&服务建议&服务话术（43人天） ui处理",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 3.0,
-          "effort_completed": 0.0,
+          "effort_completed": 3.0,
           "story_id": "1165152329001226191",
           "workspace_id": "65152329",
           "owner": "云燕;"
         },
         {
           "id": "1165152329001248104",
-          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标  前端功能开发",
-          "status": "pending",
+          "name": "【中航证券三期】业绩考核等页面根据角色展示对应指标  后端开发",
+          "status": "done",
           "begin": "2026-12-25",
           "due": "2026-12-25",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 3.0,
+          "effort_completed": 3.0,
           "story_id": "1165152329001250031",
           "workspace_id": "65152329",
           "owner": "云燕;"
@@ -3170,6 +3182,11 @@
         }
       ],
       "daily_data": {
+        "2026-12-25": {
+          "hours": 10,
+          "task_count": 3,
+          "saturation": "busy"
+        },
         "2026-12-24": {
           "hours": 10,
           "task_count": 3,
@@ -3184,11 +3201,6 @@
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
-        },
-        "2026-12-25": {
-          "hours": 11,
-          "task_count": 2,
-          "saturation": "busy"
         },
         "2026-12-29": {
           "hours": 8,
@@ -3561,12 +3573,12 @@
         },
         {
           "id": "1165152329001249904",
-          "name": "【中信信托一期】【合入26.05基线】超级活码加好友轮流分配优化，业务测试问题跟进及测试环境复测",
-          "status": "pending",
+          "name": "【中信信托一期】【合入26.05基线】超级活码加好友轮流分配优化，业务测试问题，轮流分配场景调整后测试",
+          "status": "done",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 1.0,
-          "effort_completed": 0.0,
+          "effort_completed": 1.0,
           "story_id": "1165152329001248144",
           "workspace_id": "65152329",
           "owner": "希希;"
@@ -3574,11 +3586,11 @@
         {
           "id": "1165152329001249902",
           "name": "【中信信托一期】企微管家私有化维保，测试环境更新基线版本后的bug、需求验证",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 2.0,
-          "effort_completed": 0.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001244928",
           "workspace_id": "65152329",
           "owner": "希希;"
@@ -3586,11 +3598,11 @@
         {
           "id": "1165152329001249899",
           "name": "【财信吉祥人寿一期】【P1】智能营销系统活动轨迹上报，动态提醒和渠道隔离场景测试",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-25",
           "due": "2026-12-25",
-          "effort": 3.0,
-          "effort_completed": 0.0,
+          "effort": 2.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001243856",
           "workspace_id": "65152329",
           "owner": "希希;"
@@ -3601,8 +3613,8 @@
           "status": "pending",
           "begin": "2026-12-25",
           "due": "2026-12-25",
-          "effort": 2.0,
-          "effort_completed": 0.0,
+          "effort": 3.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001246756",
           "workspace_id": "65152329",
           "owner": "希希;"
@@ -5794,13 +5806,13 @@
     }
   ],
   "summary": {
-    "total_tasks": 385,
+    "total_tasks": 386,
     "by_status": {
-      "done": 298,
-      "pending": 87
+      "done": 304,
+      "pending": 82
     },
     "by_week": {
-      "2026-12-21": 163,
+      "2026-12-21": 164,
       "2026-12-28": 61,
       "2026-12-14": 146,
       "2027-01-04": 11,
