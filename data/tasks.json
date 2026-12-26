@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 19:10:55",
+  "update_time": "2026-12-26 04:10:55",
   "date_range": {
     "start": "2026-12-14",
     "end": "2027-01-24",
@@ -170,7 +170,7 @@
         {
           "id": "1165152329001247981",
           "name": "【日照银行一期】【P2】产品库数据同步优化开发",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 4.0,
@@ -182,7 +182,7 @@
         {
           "id": "1165152329001247980",
           "name": "【国投证券三期】定制需求上线事项推进",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 4.0,
@@ -1802,7 +1802,7 @@
         {
           "id": "1165152329001249574",
           "name": "【香港AIA一期】通讯录导入与企微同步（25人天）-通讯录同步性能优化，员工打标签性能优化",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 8.0,
@@ -2469,7 +2469,7 @@
           "due": "2026-12-24",
           "effort": 1.0,
           "effort_completed": 1.0,
-          "story_id": "1165152329001220052",
+          "story_id": "1165152329001250269",
           "workspace_id": "65152329",
           "owner": "阿彭;"
         },
@@ -2488,7 +2488,7 @@
         {
           "id": "1165152329001250041",
           "name": "【银河证券三期】快捷跳转组合素材侧边栏 - 前端定制开发",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 8.0,
@@ -2934,8 +2934,8 @@
           "status": "done",
           "begin": "2026-12-21",
           "due": "2026-12-21",
-          "effort": 5.0,
-          "effort_completed": 5.0,
+          "effort": 4.0,
+          "effort_completed": 4.0,
           "story_id": "1165152329001238794",
           "workspace_id": "65152329",
           "owner": "云燕;"
@@ -3114,8 +3114,8 @@
           "status": "done",
           "begin": "2026-12-25",
           "due": "2026-12-25",
-          "effort": 3.0,
-          "effort_completed": 3.0,
+          "effort": 2.0,
+          "effort_completed": 2.0,
           "story_id": "1165152329001226191",
           "workspace_id": "65152329",
           "owner": "云燕;"
@@ -3183,7 +3183,7 @@
       ],
       "daily_data": {
         "2026-12-25": {
-          "hours": 10,
+          "hours": 9,
           "task_count": 3,
           "saturation": "busy"
         },
@@ -3243,7 +3243,7 @@
           "saturation": "busy"
         },
         "2026-12-21": {
-          "hours": 10,
+          "hours": 9,
           "task_count": 2,
           "saturation": "busy"
         },
@@ -3387,7 +3387,7 @@
           "due": "2026-12-17",
           "effort": 0.5,
           "effort_completed": 0.5,
-          "story_id": "1165152329001220052",
+          "story_id": "1165152329001250269",
           "workspace_id": "65152329",
           "owner": "希希;"
         },
@@ -3610,7 +3610,7 @@
         {
           "id": "1165152329001249897",
           "name": "【财信吉祥人寿一期】【P1】人群包按渠道创建（需求变更），提交业务测试，测试支持",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 3.0,
@@ -4097,7 +4097,7 @@
           "due": "2026-12-22",
           "effort": 2.0,
           "effort_completed": 2.0,
-          "story_id": "1165152329001220052",
+          "story_id": "1165152329001250269",
           "workspace_id": "65152329",
           "owner": "盘古;"
         },
@@ -5102,7 +5102,7 @@
         {
           "id": "1165152329001248522",
           "name": "注册码需求-签到码编写",
-          "status": "pending",
+          "status": "overdue",
           "begin": "2026-12-25",
           "due": "2026-12-25",
           "effort": 8.0,
@@ -5809,7 +5809,8 @@
     "total_tasks": 386,
     "by_status": {
       "done": 304,
-      "pending": 82
+      "pending": 76,
+      "overdue": 6
     },
     "by_week": {
       "2026-12-21": 164,
