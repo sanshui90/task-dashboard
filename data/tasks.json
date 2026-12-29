@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-29 12:03:40",
+  "update_time": "2026-12-29 17:38:07",
   "date_range": {
     "start": "2026-12-21",
     "end": "2027-01-31",
@@ -98,11 +98,11 @@
         {
           "id": "1165152329001249979",
           "name": "【日照银行一期】【P2】好友数据增量同步会行内统一客户中心",
-          "status": "overdue",
+          "status": "done",
           "begin": "2026-12-28",
           "due": "2026-12-28",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001247033",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -110,11 +110,11 @@
         {
           "id": "1165152329001250076",
           "name": "【日照银行一期】【P2】产品库数据同步优化存量数据刷状态功能开发",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-29",
           "due": "2026-12-29",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001247041",
           "workspace_id": "65152329",
           "owner": "迷雾;"
@@ -1577,7 +1577,7 @@
     {
       "name": "阿彭;",
       "avatar": "阿",
-      "task_count": 23,
+      "task_count": 26,
       "tasks": [
         {
           "id": "1165152329001249877",
@@ -1724,25 +1724,61 @@
           "owner": "阿彭;"
         },
         {
-          "id": "1165152329001250042",
-          "name": "【银河证券三期】快捷跳转组合素材侧边栏 -  自测&测试",
-          "status": "overdue",
+          "id": "1165152329001250765",
+          "name": "【日照银行一期】企微管家私有化运维（2年）-产品库详情加载慢问题分析",
+          "status": "done",
           "begin": "2026-12-28",
           "due": "2026-12-28",
-          "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001250269",
+          "workspace_id": "65152329",
+          "owner": "阿彭;"
+        },
+        {
+          "id": "1165152329001250763",
+          "name": "【昆山农商行2026运维】【自拓】企微管家私有化+定制 - 安全漏洞问题处理",
+          "status": "done",
+          "begin": "2026-12-28",
+          "due": "2026-12-28",
+          "effort": 2.0,
+          "effort_completed": 2.0,
+          "story_id": "1165152329001214941",
+          "workspace_id": "65152329",
+          "owner": "阿彭;"
+        },
+        {
+          "id": "1165152329001250042",
+          "name": "【银河证券三期】快捷跳转组合素材侧边栏 -  自测&测试 ",
+          "status": "done",
+          "begin": "2026-12-28",
+          "due": "2026-12-28",
+          "effort": 6.0,
+          "effort_completed": 6.0,
           "story_id": "1165152329001250037",
+          "workspace_id": "65152329",
+          "owner": "阿彭;"
+        },
+        {
+          "id": "1165152329001250764",
+          "name": "【银河证券2026维保】企微管家运维 -无微不至活动文案修改上线",
+          "status": "done",
+          "begin": "2026-12-29",
+          "due": "2026-12-29",
+          "effort": 1.0,
+          "effort_completed": 1.0,
+          "story_id": "1165152329001201538",
           "workspace_id": "65152329",
           "owner": "阿彭;"
         },
         {
           "id": "1165152329001248434",
           "name": "【深农商行二期】【P4】产品库对接 - 分享拼接参数梳理",
-          "status": "pending",
+          "status": "done",
           "begin": "2026-12-29",
           "due": "2026-12-29",
           "effort": 8.0,
-          "effort_completed": 0.0,
+          "effort_completed": 8.0,
           "story_id": "1165152329001247685",
           "workspace_id": "65152329",
           "owner": "阿彭;"
@@ -1858,9 +1894,14 @@
       ],
       "daily_data": {
         "2026-12-28": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
+          "hours": 10,
+          "task_count": 3,
+          "saturation": "busy"
+        },
+        "2026-12-29": {
+          "hours": 9,
+          "task_count": 2,
+          "saturation": "busy"
         },
         "2026-12-25": {
           "hours": 9,
@@ -1908,11 +1949,6 @@
           "saturation": "normal"
         },
         "2026-12-30": {
-          "hours": 8,
-          "task_count": 1,
-          "saturation": "normal"
-        },
-        "2026-12-29": {
           "hours": 8,
           "task_count": 1,
           "saturation": "normal"
@@ -3966,14 +4002,14 @@
     }
   ],
   "summary": {
-    "total_tasks": 261,
+    "total_tasks": 264,
     "by_status": {
-      "done": 189,
-      "pending": 56,
-      "overdue": 16
+      "done": 196,
+      "pending": 54,
+      "overdue": 14
     },
     "by_week": {
-      "2026-12-28": 79,
+      "2026-12-28": 82,
       "2026-12-21": 167,
       "2027-01-04": 11,
       "2027-01-11": 4
